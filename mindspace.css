@@ -283,5 +283,21 @@ table{
     padding: 10px; text-align: center; 
 }
 
-
+@media (max-width: 768px) {
+  header { position: static; flex-direction: column; padding: 10px; }
+  nav { justify-content: center; gap: 5px; }
+  nav a { padding: 8px 10px; }
+  .section, .sectionper, .sectionha { padding: 20px; }
+  h1 { font-size: 26px; }
+  h2 { font-size: 20px; }
+  article, .paren, .aa, .boximo { flex-direction: column; align-items: center; }
+  .Perso, .comp, .Habit, .cont, .ONE, .TWO, .ques, .boximo, .aa, .paren {
+    width: 95%; height: auto; margin: 10px auto; padding: 15px;
+  }
+  .ONE, .TWO { white-space: pre-wrap; }
+  .button { display: block; width: 180px; height: auto; margin: 15px auto; text-align: center; }
+  img, .small-img { max-width: 100%; height: auto; }
+  table { width: 100%; font-size: 12px; }
+  .persphoto, .comportphoto, .habiphoto, .conphoto { padding-top: 0; }
+}
 
