@@ -1,4 +1,16 @@
-@media (min-width:1200px) {
+
+img, video { max-width: 100%; height: auto; }
+
+@media (max-width: 768px) {
+  * { box-sizing: border-box; }
+  header { flex-direction: column; height: auto; padding: 10px; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  nav a { margin: 0; font-size: 14px; }
+  .section { width: 100%; height: auto; margin: 0; padding: 20px; }
+  h1 { font-size: 26px; }
+  h2 { font-size: 20px; }
+  h5 { font-size: 15px; }
+}
 
 
 *{
@@ -272,4 +284,4 @@ table{
 }
 
 
-}
+
